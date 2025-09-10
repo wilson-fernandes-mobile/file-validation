@@ -1,0 +1,19 @@
+{
+  "fileValidation": {
+    "maxSizes": {
+      "image": 524288,
+      "document": 18048576,
+      "profile": 524288
+    },
+    "allowedTypes": {
+      "image": ["image/jpeg", "image/png", "image/jpg", "image/bmp"],
+      "document": ["application/pdf"],
+      "mixed": ["image/jpeg", "image/png", "image/jpg", "image/bmp", "application/pdf"]
+    },
+    "messages": {
+      "imageSizeExceeded": "A IMAGEM escolhida excede o tamanho de {size}!",
+      "documentSizeExceeded": "O DOCUMENTO escolhido excede o tamanho de {size}!",
+      "invalidFileType": "Tipo de arquivo diferente do informado!"
+    }
+  }
+}
