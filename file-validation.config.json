@@ -2,7 +2,7 @@
   "fileValidation": {
     "maxSizes": {
       "image": 524288,
-      "document": 18048576,
+      "document": 1048576,
       "profile": 524288
     },
     "allowedTypes": {
